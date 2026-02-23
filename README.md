@@ -1,0 +1,1 @@
+# Fivem-noclip-guard
